@@ -5,6 +5,7 @@
 3. Quay can be replaced with any docker registry that has credentials/protected write access to place gold master images, only tested with quay
 4. Need to make brokers (twilio, aws rds, papertrail, all of 'em optional)
 5. Need to make route 53 pluggable with other dns systems(?)
+6. Need to make digicert pluggable and replacable with lets encrypt.
 
 ## Steps
 
