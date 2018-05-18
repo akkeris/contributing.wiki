@@ -1,3 +1,13 @@
+## Notes
+
+1. Requires an F5 for ingres, may need to make region api capable of supporting nginx ingress as well.
+2. LDAP isn't required, but if its used you'll need to install corp-auth
+3. Quay can be replaced with any docker registry that has credentials/protected write access to place gold master images, only tested with quay
+4. Need to make brokers (twilio, aws rds, papertrail, all of 'em optional)
+5. Need to make route 53 pluggable with other dns systems(?)
+
+## Steps
+
 1. Check Third Party Systems:
     1. Papertrail log drain
     2. Twilio account
@@ -59,6 +69,7 @@
     4. Install akkeris-api
     5. Install auth-api
     6. Install build shuttle
+    7. Install corporate oauth (optional, if using ldap)
 8. Install site/routes for apps and auth sites
 9. Reset config or backfill config with sites
     1. Installation of metrics injection
