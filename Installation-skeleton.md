@@ -68,4 +68,4 @@
     5. Installation of rabbitmq scanner
     6. Installation of postgres scanner
     7. Installation of anomaly?
-10. Run controller-api tests, ui tests
+10. Run region-api tests, controller-api tests, ui tests
