@@ -6,6 +6,7 @@
 4. Need to make brokers (twilio, aws rds, papertrail, all of 'em optional)
 5. Need to make route 53 pluggable with other dns systems(?)
 6. Need to make digicert pluggable and replacable with lets encrypt.
+7. Support more than just AWS?... in brokers? and terraforming kube?
 
 ## Steps
 
