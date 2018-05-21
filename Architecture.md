@@ -61,3 +61,7 @@ The purpose of multiple stacks is:
 ### Brokers
 
 Brokers provide services to external services and (if they dont now, they should) register with the regional api. They can be anything from physical services to external credentials.  Broker services should probably use the open broker API standard.
+
+### Watchers
+
+Watchers can include: node, service and app watchers.  Node watchers watch for physical resources to become available and add those into the kubernetes systems (in addition to any ingress systems which need to load balance to a physical node port).  Services watchers will watch for kubernetes services, create appropriate domains as necessary and create pools within ingress systems.  Finally, app watchers will watch for application changes such as releases that have completed, crashes or other events of interest and report them to the controller.
