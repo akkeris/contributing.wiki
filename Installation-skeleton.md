@@ -43,7 +43,7 @@
     3. Installation of jenkins test system (helm? https://github.com/kubernetes/charts/tree/master/stable/jenkins)
     4. Installation of quay/registry (helm? https://github.com/kubernetes/charts/tree/master/stable/docker-registry)
     5. Installation of prometheus
-    6. Installation of fluentd + config for kafka?
+    6. Installation of fluentd + config for kafka (zookeepers)
     7. Installation of nagios/monitoring/check systems (?) setup on opsgenie?
     8. Installation of membanks (helm? ) + default dashboards
     9. Installation of alamo-api 
@@ -57,10 +57,10 @@
     17. Installation of memcached aws broker + prepro
     18. Installation of redis aws broker + prepro
     19. Installation of elastic search aws broker
-    20. Installation of mongodb broker +(prepro?)
-    21. Installation of rabbitmq broker +(prepro?)
+    20. Installation of mongodb broker 
+    21. Installation of rabbitmq broker 
     22. Installation of postgres-on-prem broker
-    23. Installation of s3 aws broker + (prepro?)
+    23. Installation of s3 aws broker
     24. Installation of service watcher
     25. Installation of node watcher
 6. Run alamo-api tests or any other tests
@@ -74,11 +74,12 @@
     7. Install corporate oauth (optional, if using ldap)
 8. Install site/routes for apps and auth sites
 9. Reset config or backfill config with sites
-    1. Installation of metrics injection
+    1. Installation of metrics sampler
     2. Installation of app watcher
     3. Installation of self diagnostics
     4. Installation of cache scanner
     5. Installation of rabbitmq scanner
     6. Installation of postgres scanner
-    7. Installation of anomaly?
+    7. Installation of anomaly/metrics-syslog-collector
+    8. Installation of router scanner
 10. Run region-api tests, controller-api tests, ui tests
