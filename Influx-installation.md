@@ -2,6 +2,8 @@ Components have been tested with
 
 influxdb-1.3.5-1.x86_64
 
+on Amazon Linux
+
 change the configuration to enable opentsdb
 ```
 [[opentsdb]]
