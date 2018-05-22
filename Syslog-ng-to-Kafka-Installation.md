@@ -1,4 +1,4 @@
-Use public AMI
+Use public AMI ami-d43a44ac
 
 Get IP address as it will be used to configure HSL on F5.
 
